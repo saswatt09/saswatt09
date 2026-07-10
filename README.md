@@ -3,7 +3,8 @@
 ## I am Saswat Samantaray..
 
 - Recent Passout from Chandigarh University
-- Currently Exploring Cyber Security Field
+- Currently Exploring Cybersecurity Field
+- Interned at Cognizant Tech Solutions
 
 
 
