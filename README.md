@@ -3,7 +3,7 @@
 ## I am Saswat Samantaray..
 
 - Recent Passout from Chandigarh University
-- Currently Exploring Cyber Security Feild
+- Currently Exploring Cyber Security Field
 
 
 
