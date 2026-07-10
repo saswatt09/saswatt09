@@ -2,9 +2,8 @@
 
 ## I am Saswat Samantaray..
 
-- 🔭 I’m currently studying in Chandigarh University
-- 🌱 I’m currently learning SpringBoot and Web Services
-
+- Recent Passout from Chandigarh University
+- Currently Exploring Cyber Security Feild
 
 
 
